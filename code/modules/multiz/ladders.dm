@@ -145,9 +145,6 @@
 			to_chat(M, span_notice("\The [A] is blocking \the [src]."))
 			return FALSE
 
-		if(egg_interdict(M, T))
-			return
-
 		if(!isliving(climber)) //Climber isnt /living somehow. skip the vorechecks and move instantly
 			return M.forceMove(T)
 
